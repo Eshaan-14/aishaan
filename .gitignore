@@ -1,0 +1,13 @@
+
+# Dependency folders
+frontend/node_modules/
+backend/node_modules/
+.vite/
+
+# Secret Files
+backend/aishaan-firebase-adminsdk.json
+.env
+
+# Build output
+frontend/dist/
+
